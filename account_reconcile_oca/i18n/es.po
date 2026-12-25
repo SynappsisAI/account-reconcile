@@ -17,6 +17,16 @@ msgstr ""
 "X-Generator: Weblate 5.6.2\n"
 
 #. module: account_reconcile_oca
+#. odoo-python
+#: code:addons/account_reconcile_oca/models/account_bank_statement_line.py:0
+msgid ""
+"%(line)s has nothing open in %(currency)s, so it can't be reconciled with a "
+"bank transaction."
+msgstr ""
+"%(line)s no tiene nada pendiente en %(currency)s, así que no se puede "
+"conciliar con un movimiento del banco."
+
+#. module: account_reconcile_oca
 #: model_terms:ir.ui.view,arch_db:account_reconcile_oca.bank_statement_line_form_reconcile_view
 msgid ""
 ".\n"
